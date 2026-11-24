@@ -1,0 +1,48 @@
+{
+  "name": "docusaurus-local-search-ngram",
+  "version": "0.1.0",
+  "description": "Docusaurus v3 local search plugin with configurable N-gram index and BM25 scoring (Japanese / CJK friendly)",
+  "repository": { "type": "git", "url": "git+https://github.com/shoma/docusaurus-local-search-ngram.git" },
+  "keywords": [
+    "docusaurus",
+    "docusaurus-plugin",
+    "search",
+    "local-search",
+    "ngram",
+    "japanese",
+    "cjk",
+    "bm25"
+  ],
+  "license": "MIT",
+  "author": "Shoma Suzuki",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "src/theme"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.json && tsc -p tsconfig.client.json && cp src/theme/SearchBar/styles.module.css dist/client/theme/SearchBar/styles.module.css",
+    "typecheck": "tsc -p tsconfig.json --noEmit && tsc -p tsconfig.client.json --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "dependencies": {
+    "cheerio": "^1.0.0"
+  },
+  "peerDependencies": {
+    "@docusaurus/core": "^3.0.0",
+    "react": "^18.0.0 || ^19.0.0",
+    "react-dom": "^18.0.0 || ^19.0.0"
+  },
+  "devDependencies": {
+    "@docusaurus/types": "^3.7.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}

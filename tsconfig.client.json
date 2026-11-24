@@ -1,0 +1,12 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "outDir": "dist/client",
+    "rootDir": "src",
+    "types": ["react"]
+  },
+  "include": ["src/theme/**/*", "src/core/**/*", "src/docusaurus-client.d.ts"],
+  "exclude": ["node_modules", "dist", "test"]
+}
