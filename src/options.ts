@@ -39,28 +39,28 @@ export function normalizeOptions(options: PluginOptions = {}): NormalizedPluginO
   const ngramSize = options.ngramSize ?? DEFAULT_OPTIONS.ngramSize;
   if (!Number.isInteger(ngramSize) || ngramSize < 1 || ngramSize > 6) {
     throw new Error(
-      `[docusaurus-local-search-ngram] "ngramSize" must be an integer between 1 and 6, received: ${String(ngramSize)}`,
+      `[@shoma/docusaurus-local-search-ngram] "ngramSize" must be an integer between 1 and 6, received: ${String(ngramSize)}`,
     );
   }
 
   const maxResults = options.maxResults ?? DEFAULT_OPTIONS.maxResults;
   if (!Number.isInteger(maxResults) || maxResults < 1) {
     throw new Error(
-      `[docusaurus-local-search-ngram] "maxResults" must be a positive integer, received: ${String(maxResults)}`,
+      `[@shoma/docusaurus-local-search-ngram] "maxResults" must be a positive integer, received: ${String(maxResults)}`,
     );
   }
 
   const maxResultsPerPage = options.maxResultsPerPage ?? DEFAULT_OPTIONS.maxResultsPerPage;
   if (!Number.isInteger(maxResultsPerPage) || maxResultsPerPage < 1) {
     throw new Error(
-      `[docusaurus-local-search-ngram] "maxResultsPerPage" must be a positive integer, received: ${String(maxResultsPerPage)}`,
+      `[@shoma/docusaurus-local-search-ngram] "maxResultsPerPage" must be a positive integer, received: ${String(maxResultsPerPage)}`,
     );
   }
 
   const maxContentLength = options.maxContentLength ?? DEFAULT_OPTIONS.maxContentLength;
   if (!Number.isInteger(maxContentLength) || maxContentLength < 0) {
     throw new Error(
-      `[docusaurus-local-search-ngram] "maxContentLength" must be a non-negative integer, received: ${String(maxContentLength)}`,
+      `[@shoma/docusaurus-local-search-ngram] "maxContentLength" must be a non-negative integer, received: ${String(maxContentLength)}`,
     );
   }
 

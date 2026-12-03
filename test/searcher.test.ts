@@ -9,7 +9,7 @@ const SAMPLE_SECTIONS: SectionDocument[] = [
     sectionTitle: 'インストール方法',
     url: '/docs/intro#install',
     pageUrl: '/docs/intro',
-    content: 'npm install docusaurus-local-search-ngram を実行してプラグインをインストールします。',
+    content: 'npm install @shoma/docusaurus-local-search-ngram を実行してプラグインをインストールします。',
   },
   {
     pageTitle: 'はじめに',
