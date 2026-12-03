@@ -7,7 +7,7 @@ import type { PluginGlobalData, SearchIndex, SearchResult } from '../../types';
 import { HighlightText } from './highlight';
 import styles from './styles.module.css';
 
-const PLUGIN_NAME = 'docusaurus-local-search-ngram';
+const PLUGIN_NAME = '@shoma/docusaurus-local-search-ngram';
 
 const FALLBACK_DATA: PluginGlobalData = {
   indexFilename: 'search-index.json',
