@@ -1,4 +1,4 @@
-# @shoma/docusaurus-local-search-ngram
+# docusaurus-local-search-ngram
 
 A lightweight, zero-backend local search plugin for **Docusaurus v3** powered by a configurable **character N-gram index** and **BM25 ranking** — built with first-class **Japanese / CJK** support.
 
@@ -12,21 +12,13 @@ A lightweight, zero-backend local search plugin for **Docusaurus v3** powered by
 
 ## Installation
 
-Configure `.npmrc` to use GitHub Packages for the `@shoma` scope:
-
-```ini
-@shoma:registry=https://npm.pkg.github.com
-```
-
-Then install the package:
-
 ```bash
-npm install @shoma/docusaurus-local-search-ngram
+npm install docusaurus-local-search-ngram
 ```
 
 ## Usage
 
-Add `@shoma/docusaurus-local-search-ngram` to `plugins` in your `docusaurus.config.ts`:
+Add `docusaurus-local-search-ngram` to `plugins` in your `docusaurus.config.ts`:
 
 ```ts
 import type { Config } from '@docusaurus/types';
@@ -35,7 +27,7 @@ const config: Config = {
   // ...
   plugins: [
     [
-      '@shoma/docusaurus-local-search-ngram',
+      'docusaurus-local-search-ngram',
       {
         ngramSize: 2,
         indexDocs: true,

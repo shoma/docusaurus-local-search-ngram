@@ -31,7 +31,7 @@ export default function docusaurusSearchNgram(
   const options = normalizeOptions(rawOptions);
 
   return {
-    name: '@shoma/docusaurus-local-search-ngram',
+    name: 'docusaurus-local-search-ngram',
 
     getThemePath() {
       return path.resolve(__dirname, './client/theme');
