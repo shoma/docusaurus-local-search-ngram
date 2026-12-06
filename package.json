@@ -1,6 +1,6 @@
 {
   "name": "docusaurus-local-search-ngram",
-  "version": "0.1.2",
+  "version": "0.1.3",
   "description": "Docusaurus v3 local search plugin with configurable N-gram index and BM25 scoring (Japanese / CJK friendly)",
   "repository": { "type": "git", "url": "git+https://github.com/shoma/docusaurus-local-search-ngram.git" },
   "keywords": [
